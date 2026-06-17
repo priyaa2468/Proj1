@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Portal</title>
+
+    <link rel="stylesheet" href="student.css">
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    >
+
+</head>
+
+<body>
+
+    <nav>
+
+        <div class="logo">
+
+            <div class="logo-box">
+                <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+
+            <h2>
+                UniEvent <span>Hub</span>
+            </h2>
+
+        </div>
+
+        <div class="nav-right">
+            <p>
+                Logged as <span>Student</span>
+            </p>
+
+            <button onclick="logout()">
+               Logout
+            </button>
+        </div>
+
+    </nav>
+
+    <!-- SEARCH -->
+
+    <section class="search-box">
+
+        <div class="heading">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <div>
+                <h1>Find Your Next Event</h1>
+                <p>Search across all colleges and campuses.</p>
+            </div>
+
+        </div>
+
+        <div class="inputs">
+
+            <div class="input-box">
+
+                <label>COLLEGE / UNIVERSITY</label>
+
+                <input
+                    type="text"
+                    id="college"
+                    placeholder="Ex: Tech University..."
+                >
+
+            </div>
+
+            <div class="input-box">
+
+                <label>LOCATION / CAMPUS</label>
+
+                <input
+                    type="text"
+                    id="location"
+                    placeholder="Ex: Main Auditorium..."
+                >
+
+            </div>
+
+        </div>
+
+        <button class="search-btn" onclick="searchEvents()">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            Search Relevant Events
+        </button>
+
+    </section>
+
+    <!-- RESULTS -->
+
+    <section class="results">
+
+        <div class="result-top">
+
+            <h2>Search Results</h2>
+
+            <p id="count">0 EVENTS FOUND</p>
+
+        </div>
+
+        <div class="cards" id="cards"></div>
+
+    </section>
+
+    <footer>
+
+        <h2>🎓 UniEvent Hub</h2>
+
+        <p>
+            © 2026 UniEvent Hub.
+            Built for the modern student ecosystem.
+        </p>
+
+    </footer>
+
+    <script src="student.js"></script>
+
+</body>
+</html>

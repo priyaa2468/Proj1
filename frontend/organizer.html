@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Organizer Portal</title>
+
+    <link rel="stylesheet" href="organizer.css">
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    >
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav>
+
+        <div class="logo">
+
+            <div class="logo-box">
+                <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+
+            <h2>
+                UniEvent <span>Hub</span>
+            </h2>
+
+        </div>
+
+        <div class="nav-right">
+
+            <p>
+                Logged as <span>Organizer</span>
+            </p>
+
+            <button onclick="logout()">
+
+                 <i class="fa-solid fa-right-from-bracket"></i>
+                  Logout
+
+            </button>
+        </div>
+
+    </nav>
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <div class="tag">
+            ORGANIZER ACCESS
+        </div>
+
+        <h1>
+            Host an Unforgettable
+            <span>Campus Event</span>
+        </h1>
+
+        <p>
+            Ready to bring your community together?
+            Fill in the details below to publish your
+            event to the UniEvent network.
+        </p>
+
+    </section>
+
+    <!-- FORM -->
+
+    <section class="form-section">
+
+        <div class="form-grid">
+
+            <div class="input-box">
+
+                <label>EVENT TITLE</label>
+
+                <input
+                    type="text"
+                    id="title"
+                    placeholder="The Big Tech Meetup"
+                >
+
+            </div>
+
+            <div class="input-box">
+
+                <label>COLLEGE/UNIVERSITY</label>
+
+                <input
+                    type="text"
+                    id="college"
+                    placeholder="Greenwood Univ"
+                >
+
+            </div>
+
+            <div class="input-box">
+
+                <label>VENUE LOCATION</label>
+
+                <input
+                    type="text"
+                    id="location"
+                    placeholder="West Wing, Hall A"
+                >
+
+            </div>
+
+            <div class="input-box">
+
+                <label>EVENT DATE</label>
+
+                <input
+                 type="date"
+                 id="event_date"
+                >
+
+            </div>
+
+        </div>
+
+        <div class="input-box full">
+
+    <label>CATEGORY</label>
+
+    <select id="category">
+
+        <option value="Technology">
+            Technology
+        </option>
+
+        <option value="Cultural & Arts">
+            Cultural & Arts
+        </option>
+
+        <option value="Sports & Athletics">
+            Sports & Athletics
+        </option>
+
+        <option value="Academic Workshop">
+            Academic Workshop
+        </option>
+
+        <option value="Hackathon">
+            Hackathon
+        </option>
+
+        <option value="Seminar">
+            Seminar
+        </option>
+
+        <option value="Gaming">
+            Gaming
+        </option>
+
+    </select>
+
+</div>
+
+        <div class="input-box full">
+
+            <label>DESCRIPTION</label>
+
+            <textarea
+                id="description"
+                placeholder="Share the agenda, speakers, or requirements for this event..."
+            ></textarea>
+
+        </div>
+
+        <button
+            class="publish-btn"
+            onclick="publishEvent()"
+        >
+
+            <i class="fa-solid fa-circle-plus"></i>
+
+            Publish Event Now
+
+        </button>
+
+    </section>
+
+    <!-- RECENT -->
+
+    <section class="recent-section">
+
+        <h2>
+            ✅ Recently Published
+        </h2>
+
+        <div id="recentEvents"></div>
+
+    </section>
+
+    <script src="organizer.js"></script>
+
+</body>
+</html>

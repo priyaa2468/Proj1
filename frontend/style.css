@@ -1,0 +1,170 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+body{
+    background:#f5f7fb;
+}
+
+.navbar{
+    background:white;
+    padding:20px 40px;
+    border-bottom:1px solid #ddd;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.logo-box{
+    width:48px;
+    height:48px;
+    background:#5b4bff;
+    border-radius:12px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    font-size:22px;
+}
+
+.logo h2{
+    font-size:38px;
+    color:#111827;
+}
+
+.logo span{
+    color:#5b4bff;
+}
+
+.hero{
+    width:90%;
+    margin:auto;
+    text-align:center;
+    padding-top:80px;
+}
+
+.hero h1{
+    font-size:70px;
+    font-weight:bold;
+    color:#0f172a;
+}
+
+.hero h1 span{
+    color:#5b4bff;
+}
+
+.hero p{
+    margin-top:20px;
+    color:#475569;
+    font-size:24px;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    margin-top:70px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:500px;
+    padding:40px;
+    border-radius:30px;
+    text-align:left;
+    position:relative;
+}
+
+.student{
+    background:white;
+    border:2px solid #6c63ff;
+}
+
+.organizer{
+    background:#07122e;
+    color:white;
+}
+
+.icon-box{
+    width:80px;
+    height:80px;
+    border-radius:20px;
+    background:#eef2ff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:32px;
+    color:#5b4bff;
+}
+
+.dark{
+    background:#162447;
+}
+
+.card h2{
+    margin-top:40px;
+    font-size:42px;
+}
+
+.card p{
+    margin-top:20px;
+    font-size:24px;
+    line-height:40px;
+}
+
+.card button{
+    margin-top:40px;
+    border:none;
+    background:none;
+    color:#5b4bff;
+    font-size:28px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.search-section{
+    margin-top:70px;
+}
+
+.search-section input{
+    width:400px;
+    padding:16px;
+    border-radius:10px;
+    border:1px solid #ccc;
+    font-size:18px;
+}
+
+.search-section button{
+    padding:16px 25px;
+    background:#5b4bff;
+    border:none;
+    color:white;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:18px;
+}
+
+#eventsContainer{
+    margin-top:50px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+}
+
+.event-card{
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    text-align:left;
+}
+
+.event-card h3{
+    color:#5b4bff;
+}
